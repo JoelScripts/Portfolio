@@ -1,41 +1,40 @@
 # Portfolio
 
-Personal portfolio site for **Joel G** ([@JoelScripts](https://github.com/JoelScripts)) — software, Lua and FiveM developer.
+A portfolio website showcasing my ability as a software developer in conjunction with Lua & FiveM.
 
-Static HTML, CSS and vanilla JavaScript. No build step, no dependencies.
+The site is static created using HTML, CSS and JS.
 
-## Structure
+File Structure
 
-```
-index.html            # single page: hero, about, work, contact
-css/main.css          # design tokens + all styling
-javascript/main.js    # header state, mobile nav, scroll spy, reveal
-assets/               # images (portrait, project art)
-```
+``
 
-## Local development
+Index.html # Homepage layout with Hero, About, Work and Contact sections
+css/main.css # Contains all styling and tokens
+Javascript/main.js // has header, mobile navigation, scrollspy and reveal
+Assets/ # Files used in the website (Profile image, Project art)
 
-Open `index.html` directly, or serve the folder:
+`
 
-```bash
+Use the site locally
+
+Open file or run
+
+`bash
+
 python -m http.server 8000
-# → http://localhost:8000
-```
 
-## Deploying
+# http://localhost:8000
 
-Push the repository and enable GitHub Pages on the `main` branch (root).
-The site is served as-is — there is nothing to build.
+``
 
-## Editing content
+Deploying
 
-- **Text, links and project entries** — everything lives in `index.html`.
-  Projects are `<article class="work-item">` blocks inside the `#work` section;
-  duplicate one to add another.
-- **Colours and fonts** — the `:root` block at the top of `css/main.css`.
-  The palette (`#08090b` base, `#1b2029` hairlines, `#ffab48` accent) matches
-  [Project Tracker](https://github.com/JoelScripts/Project-Tracker).
+Push to the repo and turn on github pages. Choose main as your root and it will get deployed as is.
 
-## Licence
+Making Changes
 
-See [LICENSE](./LICENSE).
+All the text, links and projects are in index.html Projects are in article tags with class work-item in the #work section. To add more projects: just copy one of the other ones! And you can also change all the colours and fonts, by editing the:root section at the top of the css/main.css file. I've used the same colour palette for this as for the Project Tracker: (#08090b, #1b2029, #ffab48).
+
+License
+
+View License
