@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Project330 Airbus A330-300 technical artwork</title>
+  <desc id="desc">A clean technical top-down illustration of a twin-engine widebody aircraft on a dark blueprint-style background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111a25"/>
+      <stop offset="1" stop-color="#080b11"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8eef6"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#aebdce"/>
+    </linearGradient>
+    <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M45 0H0V45" fill="none" stroke="#6f8aa5" stroke-opacity=".13" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="700" rx="28" fill="url(#bg)"/>
+  <rect width="900" height="700" rx="28" fill="url(#grid)"/>
+  <g fill="none" stroke="#6e9dc7" stroke-opacity=".3" stroke-width="2">
+    <circle cx="450" cy="345" r="250"/>
+    <circle cx="450" cy="345" r="215" stroke-dasharray="5 10"/>
+    <path d="M80 345H820M450 55V635" stroke-dasharray="4 12"/>
+  </g>
+  <g transform="translate(450 345)" fill="url(#plane)" stroke="#9eafc1" stroke-width="2">
+    <path d="M0-260 C12-245 15-210 17-175 L24-55 L270 70 Q286 80 282 94 Q278 108 260 103 L24 42 L18 155 L92 205 Q103 214 98 225 Q94 235 80 231 L0 202 L-80 231 Q-94 235-98 225 Q-103 214-92 205 L-18 155 L-24 42 L-260 103 Q-278 108-282 94 Q-286 80-270 70 L-24-55 L-17-175 Q-12-245 0-260Z"/>
+    <path d="M-17-164 L-112-211 Q-126-218-137-207 L-83-152Z" fill="#cbd6e2"/>
+    <path d="M17-164 L112-211 Q126-218 137-207 L83-152Z" fill="#cbd6e2"/>
+    <path d="M-18 116 L-102 160 L-91 174 L-17 145Z" fill="#cbd6e2"/>
+    <path d="M18 116 L102 160 L91 174 L17 145Z" fill="#cbd6e2"/>
+    <path d="M-28-30 Q0-45 28-30 L22 135 Q0 150-22 135Z" fill="#d5dee8" stroke="none"/>
+    <path d="M-12-230 Q0-242 12-230 L8-195 L-8-195Z" fill="#8fa5ba" stroke="none"/>
+  </g>
+  <g fill="#dbe7f3" font-family="Arial, sans-serif">
+    <text x="54" y="78" font-size="28" font-weight="700" letter-spacing="5">PROJECT330</text>
+    <text x="56" y="112" font-size="16" fill="#8fa9c2" letter-spacing="3">A330-300 · X-PLANE 12</text>
+    <text x="56" y="645" font-size="14" fill="#8fa9c2" letter-spacing="2">INCREMENTAL AIRCRAFT SYSTEMS DEVELOPMENT</text>
+  </g>
+  <g fill="#d64c4c">
+    <circle cx="806" cy="78" r="7"/>
+  </g>
+  <text x="827" y="84" fill="#dbe7f3" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">IN PROGRESS</text>
+</svg>

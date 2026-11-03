@@ -38,3 +38,7 @@ All the text, links and projects are in index.html Projects are in article tags 
 License
 
 View License
+
+## Featured project: Project330
+
+Project330 is an ongoing, incremental improvement project for the Laminar Research Airbus A330-300 in X-Plane 12. It focuses on researching and improving the existing aircraft progressively, with technical findings documented in a dedicated knowledge base. The project is in development; no completion or release is implied.
