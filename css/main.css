@@ -739,6 +739,16 @@ main,
   filter: grayscale(0.4) brightness(0.92);
 }
 
+.work-item__media--icon {
+  background: #050a20;
+}
+
+.work-item__media--icon img {
+  object-fit: contain;
+  padding: 18px;
+  filter: none;
+}
+
 .work-item:hover .work-item__media {
   border-color: rgba(255, 171, 72, 0.5);
 }
